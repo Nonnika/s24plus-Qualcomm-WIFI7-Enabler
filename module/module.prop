@@ -1,0 +1,6 @@
+id=s24plus_wifi7
+name=S24+ Wi-Fi 7 Enabler
+version=v1.2.0
+versionCode=120
+author=Nonnika
+description=Runtime Wi-Fi 7 (802.11be / MLO) enabler for temporary-rooted Snapdragon Galaxy S24+ (SM-S926*). Zero partition writes; reboot restores stock.
